@@ -10,6 +10,10 @@ Logo AR is a React Native (Expo) demo of AR image tracking with video playback o
   <img src="docs/screenshots/logo-display.png" width="260" alt="Full-screen logo ready to be scanned" />
 </p>
 
+<p align="center">
+  <a href="https://drive.google.com/file/d/1KJSDRxUuJLgljfySBFJ3qjxpxKeP_fo_/view"><b>▶ Watch the demo video</b></a> (scanning a logo on a real iPhone)
+</p>
+
 ## Features
 
 - **Video anchored on the scanned logo.** The video plane is sized to the logo's physical width and follows it in 3D.
