@@ -5,6 +5,7 @@ Point your phone at a team logo and a video plays on top of it, anchored to the 
 Logo AR is a React Native (Expo) demo of AR image tracking with video playback on iOS and Android. Teams have a logo and a short video. The app recognises the logo through the camera and plays that team's video on it. Logos and videos are loaded at runtime, so content can change without an app update.
 
 <p align="center">
+https://github.com/user-attachments/assets/f7ba16ac-2977-4391-b152-d151945400af
   <img src="docs/screenshots/targets.png" width="260" alt="List of team logos with their assigned videos" />
   <img src="docs/screenshots/editor.png" width="260" alt="Editor sheet to replace a logo or video" />
   <img src="docs/screenshots/logo-display.png" width="260" alt="Full-screen logo ready to be scanned" />
