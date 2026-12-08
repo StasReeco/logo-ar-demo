@@ -1,0 +1,33 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="expo.modules.arvideo" >
+4
+5    <uses-sdk android:minSdkVersion="24" />
+5-->INJECTED
+5-->INJECTED
+6
+7    <uses-permission android:name="android.permission.CAMERA" />
+7-->/Users/stassmirov/Documents/my-expo-app/modules/ar-video/android/src/main/AndroidManifest.xml:2:3-63
+7-->/Users/stassmirov/Documents/my-expo-app/modules/ar-video/android/src/main/AndroidManifest.xml:2:20-60
+8    <uses-permission android:name="android.permission.INTERNET" />
+8-->/Users/stassmirov/Documents/my-expo-app/modules/ar-video/android/src/main/AndroidManifest.xml:3:3-65
+8-->/Users/stassmirov/Documents/my-expo-app/modules/ar-video/android/src/main/AndroidManifest.xml:3:20-62
+9
+10    <uses-feature
+10-->/Users/stassmirov/Documents/my-expo-app/modules/ar-video/android/src/main/AndroidManifest.xml:4:3-86
+11        android:name="android.hardware.camera.ar"
+11-->/Users/stassmirov/Documents/my-expo-app/modules/ar-video/android/src/main/AndroidManifest.xml:4:17-58
+12        android:required="false" />
+12-->/Users/stassmirov/Documents/my-expo-app/modules/ar-video/android/src/main/AndroidManifest.xml:4:59-83
+13
+14    <application>
+14-->/Users/stassmirov/Documents/my-expo-app/modules/ar-video/android/src/main/AndroidManifest.xml:5:3-7:17
+15        <meta-data
+15-->/Users/stassmirov/Documents/my-expo-app/modules/ar-video/android/src/main/AndroidManifest.xml:6:5-77
+16            android:name="com.google.ar.core"
+16-->/Users/stassmirov/Documents/my-expo-app/modules/ar-video/android/src/main/AndroidManifest.xml:6:16-49
+17            android:value="optional" />
+17-->/Users/stassmirov/Documents/my-expo-app/modules/ar-video/android/src/main/AndroidManifest.xml:6:50-74
+18    </application>
+19
+20</manifest>

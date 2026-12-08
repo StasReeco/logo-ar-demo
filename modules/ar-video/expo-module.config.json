@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["ArVideoModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.arvideo.ArVideoModule"]
+  }
+}
